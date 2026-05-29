@@ -1,0 +1,99 @@
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Local config
+local.properties
+.idea/
+
+# Android Studio / IntelliJ
+*.iml
+.idea/caches
+.idea/libraries
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/compiler.xml
+.idea/jarRepositories.xml
+.idea/misc.xml
+.idea/deploymentTargetSelector.xml
+.idea/vcs.xml
+.idea/render.experimental.xml
+
+# Keystore
+*.jks
+*.keystore
+*.pem
+
+# Signing configs
+signing.properties
+key.properties
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+generated/
+out/
+
+# Firebase Crashlytics
+com_crashlytics_export_strings.xml
+
+# NDK
+obj/
+.libs/
+
+# Kotlin
+.kotlin/
+kotlin/errors/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux
+*~
+
+# VSCode
+.vscode/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Bundle / APK
+*.apk
+*.aab
+
+# Profiling
+*.hprof
+
+# Jetpack Compose
+.compose_compiler/
+
+# Navigation Safe Args
+.navigation/
+
+# Room
+room-schema/
+
+# Secrets
+secrets.properties
+apikey.properties
