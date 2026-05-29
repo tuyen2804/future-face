@@ -1,0 +1,167 @@
+[
+  {
+    "category_id": "age",
+    "category_name": "AGE",
+    "title": {
+      "en": "Age",
+      "vi": "Tuổi"
+    },
+    "gender": ["male", "female"],
+    "female_icon": "https://cdn.lyrebirdstudio.net/facelab_v3/female/age/icon.png",
+    "male_icon": "https://cdn.lyrebirdstudio.net/facelab_v3/male/age/icon.png",
+    "filters": [
+      {
+        "id": "teen",
+        "name": "Teen",
+        "type": "free",
+        "gender": ["male", "female"],
+        "variants": ["teen_m", "teen_f"],
+        "translations": {
+          "en": "Teen",
+          "vi": "Trẻ tuổi"
+        },
+        "female_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/teen_f_female.jpg",
+        "male_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/teen_m_male.jpg"
+      },
+      {
+        "id": "old_v3",
+        "name": "Old",
+        "type": "free",
+        "gender": ["male", "female"],
+        "variants": ["old_v3_m", "old_v3_f"],
+        "translations": {
+          "en": "Old",
+          "vi": "Lão hóa"
+        },
+        "female_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/old_v3_f_female.jpg",
+        "male_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/old_v3_m_male.jpg"
+      },
+      {
+        "id": "babyface_alpha",
+        "name": "Babyface",
+        "type": "pro",
+        "gender": ["male", "female"],
+        "variants": ["babyface_alpha_m", "babyface_alpha_f"],
+        "translations": {
+          "en": "Babyface",
+          "vi": "Mặt em bé"
+        },
+        "female_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/babyface_alpha_f_female.jpg",
+        "male_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/babyface_alpha_m_male.jpg"
+      },
+      {
+        "id": "young",
+        "name": "Young",
+        "type": "pro",
+        "gender": ["male", "female"],
+        "variants": ["young_m", "young_f"],
+        "translations": {
+          "en": "Young",
+          "vi": "Trẻ hóa"
+        },
+        "female_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/young_f_female.jpg",
+        "male_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/young_m_male.jpg"
+      },
+      {
+        "id": "teenager",
+        "name": "Youth",
+        "type": "pro",
+        "gender": ["male", "female"],
+        "variants": ["teenager"],
+        "translations": {
+          "en": "Youth",
+          "vi": "Thanh xuân"
+        },
+        "female_icon": "https://dev-plat-cdn.lyrebirdstudio.net/facelab/public/youth_f_female.jpg",
+        "male_icon": "https://dev-plat-cdn.lyrebirdstudio.net/facelab/public/youth_m_male.jpg"
+      }
+    ]
+  },
+  {
+    "category_id": "gender",
+    "category_name": "Gender",
+    "title": {
+      "en": "Gender",
+      "vi": "Giới tính"
+    },
+    "gender": ["male", "female"],
+    "female_icon": "https://cdn.lyrebirdstudio.net/facelab_v3/female/gender/icon.png",
+    "male_icon": "https://cdn.lyrebirdstudio.net/facelab_v3/male/gender/icon.png",
+    "filters": [
+      {
+        "id": "masculine",
+        "name": "Masculine",
+        "type": "free",
+        "gender": ["male"],
+        "variants": ["masculine_m"],
+        "translations": {
+          "en": "Masculine",
+          "vi": "Nam tính"
+        },
+        "male_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/masculine_m_male.jpg"
+      },
+      {
+        "id": "feminine",
+        "name": "Feminine",
+        "type": "free",
+        "gender": ["female"],
+        "variants": ["feminine_f"],
+        "translations": {
+          "en": "Feminine",
+          "vi": "Nữ tính"
+        },
+        "female_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/feminine_f_female.jpg"
+      },
+      {
+        "id": "female_v2",
+        "name": "Female",
+        "type": "pro",
+        "gender": ["male"],
+        "variants": ["female_v2_m"],
+        "translations": {
+          "en": "Female",
+          "vi": "Chuyển nữ"
+        },
+        "male_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/female_v2_m_male.jpg"
+      },
+      {
+        "id": "male_fullsize",
+        "name": "Male",
+        "type": "pro",
+        "gender": ["female"],
+        "variants": ["male_fullsize"],
+        "translations": {
+          "en": "Male",
+          "vi": "Chuyển nam"
+        },
+        "female_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/male_fullsize_f_female.jpg"
+      }
+    ]
+  },
+  {
+    "category_id": "impression",
+    "category_name": "Beauty",
+    "title": {
+      "en": "Beauty",
+      "vi": "Làm đẹp"
+    },
+    "gender": ["male", "female"],
+    "female_icon": "https://cdn.lyrebirdstudio.net/facelab_v3/female/impression/icon.png",
+    "male_icon": "https://cdn.lyrebirdstudio.net/facelab_v3/male/impression/icon.png",
+    "filters": [
+      {
+        "id": "makeup_hd",
+        "name": "Makeup",
+        "type": "free",
+        "gender": ["male", "female"],
+        "variants": ["makeup_hd"],
+        "translations": {
+          "en": "Makeup",
+          "vi": "Trang điểm"
+        },
+        "female_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/makeup_hd_f_female.jpg",
+        "male_icon": "https://d1m7wp7dqf3fid.cloudfront.net/facelab/public/makeup_hd_m_male.jpg"
+      }
+    ]
+  }
+]

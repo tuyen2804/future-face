@@ -1,0 +1,379 @@
+{
+  "baseUrl": "https://cloud-cdn.appstr.org/facelab/public/",
+  "sections": [
+    {
+      "type": "appTools",
+      "id": "appTools1",
+      "title": "",
+      "localizationId": "",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "toolsFaceStudio",
+            "facelab": {
+              "category": "fun",
+              "subCategory": "age",
+              "item": ""
+            }
+          },
+          "title": "Face Studio",
+          "localizationId": "facelab_tools_title_face_studio",
+          "sample": "thumbs_home/tools_face_studio_male.jpg",
+          "isPro": false
+        },
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "toolsFaceStudio",
+            "facelab": {
+              "category": "beauty",
+              "subCategory": "reshape",
+              "item": ""
+            }
+          },
+          "title": "Reshape",
+          "localizationId": "facelab_tools_title_reshape",
+          "sample": "thumbs_home/tools_reshape_female.jpg",
+          "isPro": false
+        },
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "toolsHairStudio",
+            "facelab": {
+              "category": "hair",
+              "subCategory": "style",
+              "item": ""
+            }
+          },
+          "title": "Hair Studio",
+          "localizationId": "facelab_tools_title_hair_studio",
+          "sample": "thumbs_home/tools_hair_studio_female.jpg",
+          "isPro": false
+        },
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "toolsStartWithPhoto",
+            "facelab": {
+              "category": "fun",
+              "subCategory": "age",
+              "item": ""
+            }
+          },
+          "title": "Start With Photo",
+          "localizationId": "facelab_tools_title_start_with_photo",
+          "sample": "thumbs_home/tools_start_with_photo_male.jpg",
+          "isPro": false
+        }
+      ]
+    },
+    {
+      "type": "wideCard",
+      "id": "wideCardHairStudio",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "wideCardHairStudio",
+            "facelab": {
+              "category": "hair",
+              "subCategory": "style",
+              "item": "long_m"
+            }
+          },
+          "title": "Hair Studio",
+          "localizationId": "facelab_home_cards_title_hair_studio",
+          "subTitle": "Try new hairstyles effortlessly",
+          "subLocalizationId": "facelab_home_cards_subtitle_hair_studio",
+          "sample": "thumbs_home/card_hair_plus_male.jpg",
+          "isPro": false
+        }
+      ]
+    },
+    {
+      "type": "wideCard",
+      "id": "wideCardHairColor",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "wideCardHairStudio",
+            "facelab": {
+              "category": "hair",
+              "subCategory": "color",
+              "item": "light_delta_f"
+            }
+          },
+          "title": "Shine with Trendy Colors",
+          "localizationId": "facelab_home_cards_title_hair_color",
+          "subTitle": "Bring a fresh, fashionable twist to your hair",
+          "subLocalizationId": "facelab_home_cards_subtitle_hair_color",
+          "sample": "thumbs_home/card_hair_color_after_female.jpg",
+          "sample_before": "thumbs_home/card_hair_color_before_female.jpg",
+          "isPro": false
+        }
+      ]
+    },
+    {
+      "type": "wideCard",
+      "id": "wideCardBeardMakeover",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "wideCardBeardMakeover",
+            "facelab": {
+              "category": "hair",
+              "subCategory": "beard",
+              "item": "stubble_m"
+            }
+          },
+          "title": "Beard Makeover",
+          "localizationId": "facelab_home_cards_title_beard_makeover",
+          "subTitle": "Transform your look with a beard",
+          "subLocalizationId": "facelab_home_cards_subtitle_beard_makeover",
+          "sample": "thumbs_home/card_beard_male.jpg",
+          "isPro": false
+        }
+      ]
+    },
+    {
+      "type": "horizontal3Row",
+      "id": "horizontal3Row1",
+      "title": "For a Flawless Selfie",
+      "localizationId": "facelab_home_mini_cards_title_for_flawless_selfie",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "horizontal3Row1Glasses",
+            "facelab": {
+              "category": "beauty",
+              "subCategory": "glasses",
+              "item": "classic_m"
+            }
+          },
+          "title": "Glasses",
+          "localizationId": "facelab_home_mini_cards_title_glasses",
+          "subTitle": "Try classic eyewear styles",
+          "subLocalizationId": "facelab_home_mini_cards_subtitle_glasses",
+          "sample": "thumbs_home/mini_thumb_glasses_male.jpg",
+          "isPro": false
+        },
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "horizontal3Row1Smile",
+            "facelab": {
+              "category": "beauty",
+              "subCategory": "smiles",
+              "item": "natural_f"
+            }
+          },
+          "title": "Smile",
+          "localizationId": "facelab_home_mini_cards_title_smile",
+          "subTitle": "Add a beautiful, natural smile",
+          "subLocalizationId": "facelab_home_mini_cards_subtitle_smile",
+          "sample": "thumbs_home/mini_thumb_smile_female.jpg",
+          "isPro": false
+        },
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "horizontal3Row1BaldHair",
+            "facelab": {
+              "category": "hair",
+              "subCategory": "style",
+              "item": "bald-m"
+            }
+          },
+          "title": "Bald Hair",
+          "localizationId": "facelab_home_mini_cards_title_bald_hair",
+          "subTitle": "Experience the bold bald look",
+          "subLocalizationId": "facelab_home_mini_cards_subtitle_bald_hair",
+          "sample": "thumbs_home/mini_thumb_bald_hair_male.jpg",
+          "isPro": true
+        },
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "horizontal3Row1Feminine",
+            "facelab": {
+              "category": "beauty",
+              "subCategory": "retouch",
+              "item": "feminine_f"
+            }
+          },
+          "title": "Feminine",
+          "localizationId": "facelab_home_mini_cards_title_feminine",
+          "subTitle": "Perfect your feminine look",
+          "subLocalizationId": "facelab_home_mini_cards_subtitle_feminine",
+          "sample": "thumbs_home/mini_thumb_feminine_female.jpg",
+          "isPro": false
+        },
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "horizontal3Row1StubbleBeard",
+            "facelab": {
+              "category": "hair",
+              "subCategory": "beard",
+              "item": "stubble_m"
+            }
+          },
+          "title": "Stubble Beard",
+          "localizationId": "facelab_home_mini_cards_title_stubble_beard",
+          "subTitle": "Transform your look with stubble",
+          "subLocalizationId": "facelab_home_mini_cards_subtitle_stubble_beard",
+          "sample": "thumbs_home/mini_thumb_stubble_beard_male.jpg",
+          "isPro": false
+        },
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "horizontal3Row1WavyHair",
+            "facelab": {
+              "category": "hair",
+              "subCategory": "style",
+              "item": "wavy_m"
+            }
+          },
+          "title": "Wavy Hair",
+          "localizationId": "facelab_home_mini_cards_title_wavy_hair",
+          "subTitle": "Add soft waves to your look",
+          "subLocalizationId": "facelab_home_mini_cards_subtitle_wavy_hair",
+          "sample": "thumbs_home/mini_thumb_wavy_hair_female.jpg",
+          "isPro": true
+        }
+      ]
+    },
+    {
+      "type": "proSection",
+      "id": "proSection1",
+      "items": [
+        {
+          "sample": "thumbs_home/horizantal_pro_card_female.jpg"
+        }
+      ]
+    },
+    {
+      "type": "wideCard",
+      "id": "wideCardTeen",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "wideCardTeen",
+            "facelab": {
+              "category": "fun",
+              "subCategory": "age",
+              "item": "teen_f"
+            }
+          },
+          "title": "Youth Revival",
+          "localizationId": "facelab_home_cards_title_youth_revival",
+          "subTitle": "See yourself as a teenager!",
+          "subLocalizationId": "facelab_home_cards_subtitle_youth_revival",
+          "sample": "thumbs_home/card_teen_after_female.jpg",
+          "sample_before": "thumbs_home/card_teen_before_female.jpg",
+          "isPro": false
+        }
+      ]
+    },
+    {
+      "type": "wideCard",
+      "id": "wideCardGoldenYears",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "wideCardGoldenYears",
+            "facelab": {
+              "category": "fun",
+              "subCategory": "age",
+              "item": "old_v3_m"
+            }
+          },
+          "title": "Golden Years",
+          "localizationId": "facelab_home_cards_title_golden_years",
+          "subTitle": "See your future self",
+          "subLocalizationId": "facelab_home_cards_subtitle_golden_years",
+          "sample": "thumbs_home/card_older_default.jpg",
+          "isPro": false
+        }
+      ]
+    },
+    {
+      "type": "wideCard",
+      "id": "wideCardHairStudio",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "wideCardHairStudio",
+            "facelab": {
+              "category": "hair",
+              "subCategory": "unique",
+              "item": "sd_inpaint_riglets_hair_f"
+            }
+          },
+          "title": "Hair Studio",
+          "localizationId": "facelab_home_cards_title_hair_studio",
+          "subTitle": "Try new hairstyles effortlessly",
+          "subLocalizationId": "facelab_home_cards_subtitle_hair_studio",
+          "sample": "thumbs_home/card_hair_plus_female.jpg",
+          "isPro": true
+        }
+      ]
+    },
+    {
+      "type": "wideCard",
+      "id": "wideCardFeminine",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "wideCardTeen",
+            "facelab": {
+              "category": "beauty",
+              "subCategory": "retouch",
+              "item": "feminine_f"
+            }
+          },
+          "title": "Refine Feminine Look",
+          "localizationId": "facelab_home_cards_title_refine_feminine_look",
+          "subTitle": "Enhance your feminine features",
+          "subLocalizationId": "facelab_home_cards_subtitle_refine_feminine_look",
+          "sample": "thumbs_home/card_feminen_female.jpg",
+          "isPro": false
+        }
+      ]
+    },
+    {
+      "type": "wideCard",
+      "id": "wideCardGenderSwap",
+      "items": [
+        {
+          "deeplink": {
+            "path": "faceStudio",
+            "id": "wideCardGenderSwap",
+            "facelab": {
+              "category": "fun",
+              "subCategory": "gender",
+              "item": "male_fullsize"
+            }
+          },
+          "title": "Gender Swap",
+          "localizationId": "facelab_home_cards_title_gender_swap",
+          "subTitle": "See yourself from a different perspective",
+          "subLocalizationId": "facelab_home_cards_subtitle_gender_swap",
+          "sample": "thumbs_home/card_gender_swap_male.jpg",
+          "sample_before": "thumbs_home/card_gender_swap_female.jpg",
+          "isPro": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">FaceLab</string>
+    <string name="home_toolbar">FaceLab</string>
+
+    <!-- Home Cards and Filters -->
+    <string name="facelab_home_card_title_try">Try</string>
+    <string name="facelab_home_cards_title_aging_video">Aging Video</string>
+    <string name="facelab_home_cards_subtitle_aging_video">Watch yourself or your loved ones aging in seconds</string>
+    <string name="facelab_home_cards_title_beard_makeover">Beard Makeover</string>
+    <string name="facelab_home_cards_subtitle_beard_makeover">Transform your look with a beard</string>
+    <string name="facelab_home_cards_title_future_baby">Future Baby</string>
+    <string name="facelab_home_cards_subtitle_future_baby">Discover what your future baby will look like</string>
+    <string name="facelab_home_cards_title_gender_swap">Gender Swap</string>
+    <string name="facelab_home_cards_subtitle_gender_swap">See yourself from a different perspective</string>
+    <string name="facelab_home_cards_title_golden_years">Golden Years</string>
+    <string name="facelab_home_cards_subtitle_golden_years">See your future self</string>
+    <string name="facelab_home_cards_title_hair_color">Shine with Trendy Colors</string>
+    <string name="facelab_home_cards_subtitle_hair_color">Bring a fresh, fashionable twist to your hair</string>
+    <string name="facelab_home_cards_title_hair_studio">Hair Studio</string>
+    <string name="facelab_home_cards_subtitle_hair_studio">Try new hairstyles effortlessly</string>
+    <string name="facelab_home_cards_title_refine_feminine_look">Refine Feminine Look</string>
+    <string name="facelab_home_cards_subtitle_refine_feminine_look">Enhance your feminine features</string>
+    <string name="facelab_home_cards_title_style_your_hair">Style Your Hair</string>
+    <string name="facelab_home_cards_subtitle_style_your_hair">Explore various hairstyles</string>
+    <string name="facelab_home_cards_title_youth_revival">Youth Revival</string>
+    <string name="facelab_home_cards_subtitle_youth_revival">See yourself as a teenager!</string>
+    <string name="facelab_home_cards_title_discover">Discover</string>
+
+    <!-- Horizontal Pro Banners -->
+    <string name="facelab_home_horizontal_pro_banner_title_claim_your_free_trial">Claim your FREE trial</string>
+    <string name="facelab_home_horizontal_pro_banner_subtitle_claim_your_free_trial">Dive into professional editing</string>
+    <string name="facelab_home_horizontal_pro_banner_title_enhance_your_experience">Enhance your experience</string>
+    <string name="facelab_home_horizontal_pro_banner_subtitle_enhance_your_experience">Enjoy unlimited professional features</string>
+
+    <!-- Trial Reminder Card -->
+    <string name="feed_trial_reminder_headline">It\'s day 2 of your trial!</string>
+    <string name="feed_trial_reminder_supporting_text">We hope you enjoy our Pro experience with exclusive features.</string>
+
+    <!-- Premium Pro Banners -->
+    <string name="home_premium_banner_title">3-Day Free Trial</string>
+    <string name="home_premium_banner_description">Access to all features</string>
+    <string name="home_premium_card_button">Try Now</string>
+    <string name="home_premium_card_description">Don\'t miss 3 day free trial chance with;</string>
+    <string name="home_premium_card_description_bullet_1">Access to all premium features</string>
+    <string name="home_premium_card_description_bullet_2">Ad Free experience</string>
+    <string name="home_premium_card_description_bullet_3">No FaceLab logo on save</string>
+
+    <!-- Feed Cancel Survey Dialog -->
+    <string name="feed_survey_title">We\'re sorry you cancelled your subscription. Would you mind telling us why?</string>
+    <string name="feed_survey_answer_1">I didn’t want to forget to cancel</string>
+    <string name="feed_survey_answer_2">Premium features are insufficient</string>
+    <string name="feed_survey_answer_3">It’s too expensive</string>
+    <string name="feed_survey_answer_4">I didn’t like the filter quality</string>
+    <string name="feed_survey_answer_5">Other</string>
+    <string name="feed_survey_confirm_button">Done</string>
+    <string name="feed_survey_dismiss_button">Skip</string>
+    <string name="feed_survey_renew_text">Cancelled by accident or changed your mind?</string>
+    <string name="feed_survey_renew_button">Renew</string>
+
+    <!-- Photo Editor (FaceStudio) -->
+    <string name="photo_edit_save_button">Save</string>
+    <string name="photo_edit_undo_redo_tip">Tap arrow to undo or redo</string>
+    <string name="photo_edit_compare_tip">Hold to compare</string>
+    <string name="photo_edit_filter_none">None</string>
+    <string name="photo_edit_process_analyzing">Analyzing face details...</string>
+    <string name="photo_edit_process_almost_ready">Almost ready...</string>
+    <string name="photo_edit_discard_changes_dialog_title">Discard Changes?</string>
+    <string name="photo_edit_discard_changes_dialog_description">Are you sure you want to discard your current edits?</string>
+    <string name="photo_edit_discard_changes_dialog_confirm_button">Discard</string>
+</resources>
